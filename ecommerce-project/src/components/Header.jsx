@@ -4,7 +4,7 @@ import './header.css';
 
 export function Header({ cart }) {
   const navigate = useNavigate();
- const [searchParams] = useSearchParams();
+  const [searchParams] = useSearchParams();
 
   // I need to use a different variable name since "search"
   // is already being used below.
@@ -26,7 +26,7 @@ export function Header({ cart }) {
 
   cart.forEach((cartItem) => {
     totalQuantity += cartItem.quantity;
-  })
+  });
 
   return (
     <>
