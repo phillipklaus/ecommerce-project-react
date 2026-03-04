@@ -5,7 +5,7 @@ import { useEffect, useState } from 'react';
 import { Header } from '../components/Header'
 import './TrackingPage.css';
 
-export function TrackingPage() {
+export function TrackingPage( {cart}) {
   const { orderId, productId } = useParams();
   const [order, setOrder] = useState(null);
 
@@ -43,7 +43,7 @@ export function TrackingPage() {
       <title>Tracking</title>
       <link rel="icon" type="image/svg+xml" href="tracking-favicon.png" />
 
-      <Header />
+      <Header cart={cart}/>
 
 
 
